@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_info_group"
+        android:title="Informații"
+        app:showAsAction="never">
+        <menu>
+            <item
+                android:id="@+id/menu_about"
+                android:title="Despre Autor" />
+            <item
+                android:id="@+id/menu_version"
+                android:title="Versiune Software" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/menu_exit"
+        android:title="Ieșire Aplicație"
+        app:showAsAction="never" />
+</menu>

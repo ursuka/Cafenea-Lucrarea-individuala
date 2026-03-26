@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Adăugare Produs Meniu"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#4E342E"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Denumire preparat (ex: Cappuccino)"
+            android:inputType="textPersonName"
+            android:padding="12dp"
+            android:backgroundTint="#8D6E63"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Categorie:"
+            android:layout_marginTop="10dp"
+            android:textColor="#4E342E"
+            android:textStyle="bold"/>
+
+        <Spinner
+            android:id="@+id/spFaculties"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="5dp"
+            android:background="@android:drawable/btn_dropdown"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="15dp">
+
+            <Button
+                android:id="@+id/btnPickDate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Data Ofertei"
+                android:backgroundTint="#8D6E63"
+                android:textColor="#FFFFFF"/>
+
+            <Button
+                android:id="@+id/btnPickTime"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="5dp"
+                android:text="Ora Preparării"
+                android:backgroundTint="#8D6E63"
+                android:textColor="#FFFFFF"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvSelectedDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Data: nealeasă"
+            android:textColor="#757575" />
+
+        <TextView
+            android:id="@+id/tvSelectedTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ora: nealeasă"
+            android:textColor="#757575" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Intensitate / Mărime (1-4):"
+            android:layout_marginTop="15dp"
+            android:textStyle="bold"
+            android:textColor="#4E342E"/>
+
+        <RadioGroup
+            android:id="@+id/rgCourse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="5dp"
+            android:gravity="center">
+
+            <RadioButton
+                android:id="@+id/rbCourse1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="S"
+                android:buttonTint="#4E342E"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/rbCourse2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:buttonTint="#4E342E"
+                android:text="M" />
+
+            <RadioButton
+                android:id="@+id/rbCourse3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:buttonTint="#4E342E"
+                android:text="L" />
+
+            <RadioButton
+                android:id="@+id/rbCourse4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:buttonTint="#4E342E"
+                android:text="XL" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnPickImage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Încarcă Poză Produs"
+            android:backgroundTint="#A1887F"
+            android:textColor="#FFFFFF"/>
+
+        <ImageView
+            android:id="@+id/ivPreview"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:scaleType="centerCrop"
+            android:background="#D7CCC8"
+            android:padding="2dp"/>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="SALVEAZĂ ÎN MENIU"
+            android:layout_marginTop="30dp"
+            android:backgroundTint="#4E342E"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"/>
+
+        <CheckBox
+            android:id="@+id/cbScholar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Produs disponibil în stoc"
+            android:textColor="#4E342E"
+            android:buttonTint="#4E342E" />
+
+        <ToggleButton
+            android:id="@+id/tbActive"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textOn="Activ"
+            android:textOff="Inactiv"
+            android:checked="true" />
+    </LinearLayout>
+</ScrollView>

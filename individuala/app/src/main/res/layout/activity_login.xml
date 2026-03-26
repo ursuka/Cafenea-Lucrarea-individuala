@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="30dp">
+
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="311dp"
+        android:layout_height="252dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:src="@drawable/img" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/imgLogo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:text="Cafenea Aroma"
+        android:textColor="#4E342E"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/rgRole"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvTitle"
+        android:layout_marginTop="40dp"
+        android:orientation="horizontal"
+        android:gravity="center">
+        <RadioButton android:id="@+id/rbAdmin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Admin" android:textColor="#000000" android:buttonTint="#4E342E" android:checked="true" android:paddingEnd="20dp"/>
+        <RadioButton android:id="@+id/rbUser" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Client" android:textColor="#000000" android:buttonTint="#4E342E" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_below="@id/rgRole"
+        android:layout_marginTop="30dp"
+        android:backgroundTint="#4E342E"
+        android:text="AUTENTIFICARE"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:text="Dezvoltator: Fusa Vladislav"
+        android:textColor="#555555"
+        android:textSize="15sp" />
+</RelativeLayout>
